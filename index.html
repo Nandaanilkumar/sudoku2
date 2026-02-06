@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sudoku Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🧩 Sudoku</h1>
+
+    <div id="timer" class="timer">⏱️ Time: 00:00</div>
+
+    <div id="sudoku-grid" class="grid"></div>
+
+    <div class="buttons">
+      <button class="primary" onclick="checkSolution()">✔ Check</button>
+      <button class="secondary" onclick="newGame()">↻ New Game</button>
+    </div>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
